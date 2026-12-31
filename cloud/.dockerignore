@@ -1,0 +1,11 @@
+node_modules
+*.md
+*.log
+*.zip
+.git
+.gitignore
+.DS_Store
+__pycache__
+*.pyc
+env.example
+cloudbaserc.json

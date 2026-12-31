@@ -1,0 +1,14 @@
+{
+  "name": "office2pdf",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PDF轻工具箱 · 文件转PDF 云托管服务",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@cloudbase/node-sdk": "^2.0.0",
+    "pdf-lib": "^1.17.1"
+  }
+}
